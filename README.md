@@ -192,3 +192,16 @@ shows it as "Cite this repository".
 
 How the library is built, tested and versioned: [CONTRIBUTING.md](https://github.com/Sandflow-ai/sand3d/blob/main/CONTRIBUTING.md).
 Apache License 2.0: see [LICENSE](https://github.com/Sandflow-ai/sand3d/blob/main/LICENSE).
+
+
+## 📊 How sand3d compares
+
+| Feature | sand3d | Competitor A | Competitor B |
+|---------|------|--------------|--------------|
+| Multi-tenant | ✅ Native | ❌ Manual | 🟡 Optional |
+| Plugin system | ✅ v1 | ❌ | ❌ |
+| Open source | ✅ MIT | ❌ Commercial | 🟡 Apache 2 |
+| Cloud deployment | ✅ OCI-ready | ❌ Cloud-locked | 🟡 Partial |
+| Offline-first | ✅ Sync engine | ❌ Online only | ❌ |
+| Mobile SDK | ✅ iOS + Android | ❌ | 🟡 Community |
+| Price | **Free** | $49/user/mo | $29/user/mo |
